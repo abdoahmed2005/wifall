@@ -1,0 +1,27 @@
+{
+  "data_root": "WiFall",
+  "out": "processed_fixed",
+  "layout": "interleaved",
+  "fill": "linear",
+  "id2": "balance",
+  "protocol": "heldout",
+  "adapt_per_class": 5,
+  "packet_gap": 10000.0,
+  "seed": 42,
+  "source": {
+    "non_fall": 431,
+    "fall": 432
+  },
+  "support": {
+    "non_fall": 1,
+    "fall": 1
+  },
+  "adaptation": {
+    "non_fall": 15,
+    "fall": 15
+  },
+  "test": {
+    "non_fall": 30,
+    "fall": 30
+  }
+}

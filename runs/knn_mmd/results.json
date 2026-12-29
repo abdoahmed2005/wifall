@@ -1,0 +1,124 @@
+{
+  "config": {
+    "data": "processed_fixed",
+    "out": "runs\\knn_mmd",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "batch_size": 256,
+    "lr": 0.0005,
+    "weight_decay": 0.01,
+    "min_epochs": 200,
+    "max_epochs": 350,
+    "patience": 30,
+    "umap_dim": 32,
+    "help_ratio": 0.5,
+    "local_weight": 2.0,
+    "global_weight": 2.0,
+    "source_only": false,
+    "no_pretrained": false
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "best_epoch": 239,
+      "accuracy": 0.65,
+      "precision": 0.6451612903225806,
+      "recall": 0.6666666666666666,
+      "specificity": 0.6333333333333333,
+      "f1": 0.6557377049180327,
+      "tp": 20,
+      "tn": 19,
+      "fp": 11,
+      "fn": 10,
+      "help_set_correct": 11,
+      "help_set_size": 15
+    },
+    {
+      "seed": 1,
+      "best_epoch": 52,
+      "accuracy": 0.6833333333333333,
+      "precision": 0.9230769230769231,
+      "recall": 0.4,
+      "specificity": 0.9666666666666667,
+      "f1": 0.5581395348837209,
+      "tp": 12,
+      "tn": 29,
+      "fp": 1,
+      "fn": 18,
+      "help_set_correct": 11,
+      "help_set_size": 15
+    },
+    {
+      "seed": 2,
+      "best_epoch": 238,
+      "accuracy": 0.75,
+      "precision": 0.7777777777777778,
+      "recall": 0.7,
+      "specificity": 0.8,
+      "f1": 0.7368421052631579,
+      "tp": 21,
+      "tn": 24,
+      "fp": 6,
+      "fn": 9,
+      "help_set_correct": 11,
+      "help_set_size": 15
+    },
+    {
+      "seed": 3,
+      "best_epoch": 235,
+      "accuracy": 0.6166666666666667,
+      "precision": 0.5686274509803921,
+      "recall": 0.9666666666666667,
+      "specificity": 0.26666666666666666,
+      "f1": 0.7160493827160493,
+      "tp": 29,
+      "tn": 8,
+      "fp": 22,
+      "fn": 1,
+      "help_set_correct": 11,
+      "help_set_size": 15
+    },
+    {
+      "seed": 4,
+      "best_epoch": 201,
+      "accuracy": 0.7,
+      "precision": 0.875,
+      "recall": 0.4666666666666667,
+      "specificity": 0.9333333333333333,
+      "f1": 0.6086956521739131,
+      "tp": 14,
+      "tn": 28,
+      "fp": 2,
+      "fn": 16,
+      "help_set_correct": 11,
+      "help_set_size": 15
+    }
+  ],
+  "summary": {
+    "accuracy": {
+      "mean": 0.68,
+      "std": 0.0452155332208351
+    },
+    "precision": {
+      "mean": 0.7579286884315348,
+      "std": 0.13410821177207702
+    },
+    "recall": {
+      "mean": 0.64,
+      "std": 0.19933221850301402
+    },
+    "specificity": {
+      "mean": 0.7200000000000001,
+      "std": 0.2552558629210219
+    },
+    "f1": {
+      "mean": 0.6550928759909749,
+      "std": 0.06625964191399653
+    }
+  }
+}
